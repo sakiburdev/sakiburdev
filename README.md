@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sakibur Rahman 👋</h1>
 <h3 align="center">Aspiring Full-Stack Developer</h3>
 
-<h4 align="center">## 👨‍💻 About Me </h4>
+## 👨‍💻 About Me
 I am a passionate web development learner focused on becoming a Full-Stack Developer. I enjoy learning new technologies, solving programming problems, and building modern, responsive, and user-friendly web applications. I am continuously improving my skills through hands-on practice and real-world projects.
 
 ## 🚀 Current Activities
