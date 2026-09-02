@@ -1,7 +1,17 @@
 <h1 align="center">Hi, I'm Sakibur Rahman 👋</h1>
 <h3 align="center">Aspiring Full-Stack Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sakiburdev&label=Profile%20views&color=0e75b6&style=flat" alt="sakiburdev" /> </p>
+<h4 align="center">## 👨‍💻 About Me </h4>
+I am a passionate web development learner focused on becoming a Full-Stack Developer. I enjoy learning new technologies, solving programming problems, and building modern, responsive, and user-friendly web applications. I am continuously improving my skills through hands-on practice and real-world projects.
+
+## 🚀 Current Activities
+
+- 🌱 Exploring Full-Stack Web Development
+- 💻 Improving my skills in JavaScript and TypeScript
+- ⚛️ Learning React and modern frontend development
+- 🚀 Exploring Next.js
+- 🧩 Practicing problem-solving and writing clean code
+- 📚 Continuously learning and improving my development skills
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
