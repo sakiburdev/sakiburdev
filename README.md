@@ -35,5 +35,11 @@ I am a passionate web development learner focused on becoming a Full-Stack Devel
 </p>
 
 
+- This site is an event landing page designed for developers to explore speakers, view conference schedules, select ticket pricing plans, and register for the Dev Conference. [DevConf-2026](https://github.com/sakiburdev/B14-A01-DevConf-2026)
+
+- The main function of this website is to beautifully present information related to ticket booking for the FIFA World Cup 2026 and reviews or opinions given by viewers. [Fifa World Cup 2026](https://github.com/sakiburdev/FIFA-WORLD-CUP-2026)
+
+- This is the landing page for a coffee shop called BrewCorner, which displays the shop's coffee items, brand story, opening hours, and online ordering information. [Coffee Corner](https://github.com/sakiburdev/coffee-corner)
+
 
 
