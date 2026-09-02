@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./profile-banner.png" alt="Sakibur Rahman - Full-Stack Web Developer" width="100%">
+</p>
+
 <h1 align="center">Hi, I'm Sakibur Rahman 👋</h1>
 <h3 align="center">Aspiring Full-Stack Developer</h3>
 
