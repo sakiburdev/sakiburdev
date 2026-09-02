@@ -35,6 +35,4 @@ I am a passionate web development learner focused on becoming a Full-Stack Devel
 </p>
 
 Repository Stats & Streak:
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sakiburdev&show_icons=true&locale=en" alt="sakiburdev" /></p>
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sakiburdev&" alt="sakiburdev" /></p>
